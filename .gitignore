@@ -1,0 +1,8 @@
+improved/out/
+__pycache__/
+data/
+*.csv
+*.parquet
+*.jsonl
+*.zip
+*.pdf
