@@ -5,8 +5,8 @@
 | Study | How People Use ChatGPT |
 | Authors | Aaron Chatterji, Tom Cunningham, David Deming, Zoe Hitzig, Christopher Ong, Carl Shan and Kevin Wadman, NBER Working Paper 34255 |
 | Version used | September 15, 2025 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code exists, but the data are internal to OpenAI, so it cannot be run to the paper's result; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code exists, but the data are internal to OpenAI, so it cannot be run to the paper's result; mark "our code" |
 | Date | 9 December 2026 |
 | Done by | Claude Opus 5.5, as the agent that wrote the code and as a second agent that advised it and checked the work, under the census project's improvement protocol |
 | Cost | 3.66 dollars at list prices (writing the code and its tests 1.60; search for materials, advice and checks 2.06). Writing the improvement plan cost 1.52 more |
@@ -16,7 +16,7 @@ The paper's code is "available on request" and its data are internal to OpenAI. 
 written from the paper, for the chain to Table 1: the number of work and non-work messages sent per day in late June
 2024 and late June 2025. It builds the classifier request for one message as the paper describes, parses the model's
 answer, applies the five sample restrictions, weights the sampled messages to each day's total, and computes the table.
-It has run only on made-up inputs. The score rises from 3 to 4 of 7.
+It has run only on made-up inputs. The score rises from 2 to 3 of 6.
 
 ## 2. What the authors published
 The paper, with its classifier prompts in the appendix. No code or data; the replication package the paper names has no
